@@ -1,0 +1,45 @@
+# Environment
+.env
+*.env
+!.env.example
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Database / local data
+*.db
+*.sqlite
+*.sqlite3
+backend/recoverai.db
+
+# ML artifacts
+backend/artifacts/
+backend/ml_artifacts/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local tunnel URL
+tunnel_url.txt
+
+# Chat attachments and local logs
+.cloud-attachments/
+*.log
